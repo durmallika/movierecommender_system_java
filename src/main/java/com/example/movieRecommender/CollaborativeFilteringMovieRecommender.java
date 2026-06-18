@@ -56,6 +56,59 @@ public class CollaborativeFilteringMovieRecommender {
             "Coco", 5.0, "Up", 5.0, "Toy Story", 5.0, "Frozen", 4.0, "Minions", 4.5,
             "Shrek", 4.5, "Lion King", 5.0, "Joker", 3.0, "Titanic", 4.0, "Iron Man", 4.0
         ));
+
+/* Practice Exercise::
+// Train the system with more movies and more users and see how effective the system works. 
+// Add the followng json in initializeRatings() function in CollaborativeFilteringMovieRecommender class and run the application to see the new results.
+
+*/
+
+userRatings.put("Alice", Map.of(
+    "Inception", 5.0, "Titanic", 3.0, "Avatar", 4.5, "Joker", 4.0, "Interstellar", 4.5,
+    "Frozen", 2.5, "Iron Man", 5.0, "Up", 3.0, "Coco", 3.5, "Avengers", 4.5,
+    "Guardians of the Galaxy", 3.5, "The Shawshank Redemption", 5.0, "Forrest Gump", 4.0,
+    "The Matrix", 4.5, "Finding Nemo", 2.0, "Spider-Man", 4.0, "Madagascar", 3.0,
+    "Inside Out", 3.5, "The Dark Knight", 5.0, "La La Land", 2.5
+));
+
+userRatings.put("Bob", Map.of(
+    "Inception", 4.0, "Titanic", 2.0, "Avatar", 4.0, "Interstellar", 5.0, "Coco", 4.5,
+    "Frozen", 3.0, "Avengers", 5.0, "Black Panther", 4.0, "Joker", 4.5, "Toy Story", 3.0,
+    "Guardians of the Galaxy", 4.0, "The Shawshank Redemption", 4.5, "Forrest Gump", 5.0,
+    "The Matrix", 3.5, "Finding Nemo", 3.0, "Spider-Man", 4.5, "Madagascar", 2.5,
+    "Inside Out", 3.0, "The Dark Knight", 5.0, "La La Land", 3.5
+));
+
+userRatings.put("Charlie", Map.of(
+    "Titanic", 5.0, "Joker", 5.0, "Interstellar", 4.0, "Coco", 3.5, "Up", 4.0,
+    "Frozen", 3.5, "Toy Story", 4.5, "Lion King", 5.0, "Shrek", 4.0, "Minions", 3.0,
+    "Guardians of the Galaxy", 2.0, "The Shawshank Redemption", 4.5, "Forrest Gump", 5.0,
+    "The Matrix", 2.5, "Finding Nemo", 4.5, "Spider-Man", 3.0, "Madagascar", 2.0,
+    "Inside Out", 4.0, "The Dark Knight", 3.0, "La La Land", 4.5
+));
+
+userRatings.put("Dave", Map.of(
+    "Iron Man", 4.5, "Avengers", 4.0, "Black Panther", 5.0, "Inception", 3.5,
+    "Joker", 4.0, "Shrek", 4.0, "Minions", 3.5, "Frozen", 2.0, "Lion King", 4.5,
+    "Toy Story", 4.0, 
+    "Guardians of the Galaxy", 4.5, "The Shawshank Redemption", 3.5, "Forrest Gump", 2.0,
+    "The Matrix", 3.0, "Finding Nemo", 3.5, "Spider-Man", 5.0, "Madagascar", 4.0,
+    "Inside Out", 2.5, "The Dark Knight", 4.5, "La La Land", 2.0
+));
+
+userRatings.put("Eve", Map.of(
+    "Coco", 5.0, "Up", 5.0, "Toy Story", 5.0, "Frozen", 4.0, "Minions", 4.5,
+    "Shrek", 4.5, "Lion King", 5.0, "Joker", 3.0, "Titanic", 4.0, "Iron Man", 4.0,
+    "Guardians of the Galaxy", 2.5, "The Shawshank Redemption", 4.0, 
+    "Forrest Gump", 3.5,"The Matrix", 2.0,"Finding Nemo", 4.5,"Spider-Man", 3.5,
+    "Madagascar", 3.0,"Inside Out", 5.0,"The Dark Knight", 2.5,"La La Land",4.0
+));
+
+
+
+
+
+
     }
 
     private static List<String> getRecommendations(String targetUser) {
